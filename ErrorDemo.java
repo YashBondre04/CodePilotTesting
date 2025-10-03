@@ -1,1 +1,1 @@
-'public class ErrorDemo { public static void main(String[] args) { int x = 5 System.out.pritln("Value: " + x); } }'  
+'public class ErrorDemo { public static void main(String[] args) { int x = 5 System.out.pitln("Value: " + x); } }'  
