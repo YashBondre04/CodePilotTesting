@@ -1,0 +1,1 @@
+'public class BuggyCode {\n    public static void main(String[] args) {\n        int a = 10;\n        int b = 0;\n        System.out.println("Result: " + divide(a, b));\n    }\n\n    public static int divide(int x, int y) {\n        return x / y;\n    }\n}\n'  
